@@ -1,317 +1,317 @@
 {
   "https://ak.qpl.eworx.com/": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "15c5955ae42a95846bfc65cdc14007fd58641c818b57877db308e1e5d98140fd",
     "last_changed": "2026-12-21",
-    "state": "new"
+    "state": "unchanged"
   },
   "https://apl.codot.gov/": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "error": "HTTP Error 403: Forbidden",
     "hash": "a0b91a4055187b938c20925d863ecfa3e2cadd9bbd6350cbd308a8beda137963",
     "last_changed": "2026-11-16",
     "state": "error"
   },
   "https://app.box.com/s/9ehju54s6u8qatue4ioydpu2n1anebvk": {
-    "checked": "2026-12-21",
-    "hash": "3c833280eb0395df709299d57236470778d7e3c3fcd9b8fa48a06de1aef2afca",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "6bd0d67e4c27efa53ea8e0aa34aea309a918416c3fc69b04dac240e17440028c",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://app.mdt.mt.gov/ess-qpl/": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "9471ee83d94954f42e58ddf9a371d4bc5e420322c39be8c78a226f894782f1bc",
     "last_changed": "2026-12-21",
-    "state": "new"
+    "state": "unchanged"
   },
   "https://app.udot.utah.gov/prod/mat/f?p=244:1": {
-    "checked": "2026-12-21",
-    "hash": "c3c0cff841d0cb38500249ddfbb3a234eaf1e4d91f966b2ff134d98248aa87c5",
-    "last_changed": "2026-12-21",
+    "checked": "2026-12-28",
+    "hash": "432f66e2f839ca2d6e2981522c8683cc597987bedd1a7351dbc6180bd214e25e",
+    "last_changed": "2026-12-28",
     "state": "changed"
   },
   "https://apps.azdot.gov/files/26/apl/ADOT-Approved-Product-List.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
     "last_changed": null,
     "state": "error"
   },
   "https://apps.itd.idaho.gov/Apps/qpl2/Products": {
-    "checked": "2026-12-21",
-    "hash": "d36ea0079d824cd2787c40e7415c9a0bd1fcf205661bf4dea60a0e7afca2669f",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "b012733365ae0de52e44983205227183adf8c5b0636ddfd1e2761386a4791827",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://apps.ncdot.gov/vendor/approvedproducts/": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "562b363aee2df9afd46ea1bfcbc9bb978072ee347d59b4276e5fb4bf1d1790c9",
     "last_changed": "2026-11-16",
     "state": "unchanged"
   },
   "https://apps.sd.gov/HC60ApprovedProducts/Main.aspx": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "fc13df21f547747fe15920238c464ba71a4a0ab9474f22a311c4a00c2da9ec5d",
     "last_changed": "2026-12-21",
-    "state": "new"
+    "state": "unchanged"
   },
   "https://ardot.gov/divisions/materials/qualified-product-list-qpl/": {
-    "checked": "2026-12-21",
-    "hash": "d74d24a26e9901e6983e2c4c6a77c667526f76ef266b2c92cceb3ff5b9adc09f",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "2fca0c7e2f6299c90843ba8a513566c5e8ae3dd56e2061fe81f00e5d6c6a2178",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://docs.penndot.pa.gov/public/Bureaus/BOCM/BOCM_MTD_LAB/Publications/PUB_35/Current_Edition/Bulletin15.pdf": {
-    "checked": "2026-12-21",
-    "hash": "c59a80fabef319afcd66debf97c60506fd5c404f2902d1209bef1cbcf2e929b3",
-    "last_changed": "2026-12-21",
+    "checked": "2026-12-28",
+    "hash": "e404505b9e5b3355dffd555fe95fe27a80abd9ca17190fdf8e7a714e12d9ec0f",
+    "last_changed": "2026-12-28",
     "state": "changed"
   },
   "https://dot.nebraska.gov/business-center/materials/approved-products/": {
-    "checked": "2026-12-21",
-    "hash": "f6c5812d6acab689e1b0d03006acbe0674ad0772c450e5521bfa4244fa30c1f5",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "d1d64228eb51828dadc1187be615c7a0c37766b4bc66d607125b172acc12c816",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://dot.ny.gov/divisions/engineering/technical-services/materials/approved/list": {
-    "checked": "2026-12-21",
-    "hash": "721594eba660e66f6a5170a417984bcccdf5a587bee09a95b451af1f1ec1ae9d",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "602080d03f5ba6022382bc26ed4d763d4e49518eb3ed394e60105b57c73ce069",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://dotd.la.gov/about/office-of-operations/traffic-services/traffic-operations-approved-products-list-toapl/": {
-    "checked": "2026-12-21",
-    "hash": "981c802cab334caad9bc8966d28772c8a378dc343989c7deb5a8d0124f99830d",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "5f40edc3d73db594ce7135e039a2a72b80b0f899228bc952899f104fd042f3ae",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://hidot.hawaii.gov/highways/files/2025/02/APL-020125.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "5b98bc8d55d6c75ff6ae86074d903c6111891a23f4ec01f2a6a14836625b4af4",
     "last_changed": "2026-11-16",
     "state": "unchanged"
   },
   "https://idot.illinois.gov/doing-business/materials-marketplace.html": {
-    "checked": "2026-12-21",
-    "hash": "f7e6ab61330074d09a108ce53f23e96f431afdf0ce73659be10ee853d131fa88",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "bf1a7f6f8512e15da7b8ccef8944dc6b67dae6dea1066d3b3d37b9760534ce35",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://info2.scdot.org/Materials/Pages/QualifiedProd.aspx": {
-    "checked": "2026-12-21",
-    "hash": "fdd1fac07715244246402933edd56640ac2bf2e9af5465ea209c190b9372ea32",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "2bea39d67be8e1df242f0c7a4f4a2f9b4a990066e67d17a15345738bf55db222",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://ksdot.gov/home/showpublisheddocument/252/638741910029200000": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
     "last_changed": null,
     "state": "error"
   },
   "https://maple.iowadot.gov": {
-    "checked": "2026-12-21",
-    "hash": "996795654e060f8ab16d3a75449759832ca01678eb45abc2592621dc80440e98",
-    "last_changed": "2026-12-21",
+    "checked": "2026-12-28",
+    "hash": "28e4552908e274594253d31630148b3a4071aaff6ec03bd7c06a61ceff17ccaa",
+    "last_changed": "2026-12-28",
     "state": "changed"
   },
   "https://materialsandresearch.deldot.gov/index.php/Approved_Product_Lists": {
-    "checked": "2026-12-21",
-    "hash": "bdcaad347c869a83edcf58f803997c547bdc20619d1fa322784796d09586efcc",
-    "last_changed": "2026-12-21",
+    "checked": "2026-12-28",
+    "hash": "9087bd2d469615f470284dac3f74bf53a89269ac4ab8354f6aa982b414b5e46e",
+    "last_changed": "2026-12-28",
     "state": "changed"
   },
   "https://mdot.ms.gov/applications/mpl/": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "5f221fc0ac97064f522ccb960aa30be4a7987d6678bbe74a070e1ac93b7996ec",
     "last_changed": "2026-12-21",
-    "state": "new"
+    "state": "unchanged"
   },
   "https://mets.dot.ca.gov/aml/LED.php?type=2&print=yes": {
-    "checked": "2026-12-21",
-    "hash": "26ae4301f42411aacd08345cc5d739926d2ef863033c1a1633093f0b379c580c",
-    "last_changed": "2026-12-21",
+    "checked": "2026-12-28",
+    "hash": "5448267dbaa5bfb07058c35c16887b01cf65b3ab5855c7e53638175074d53b09",
+    "last_changed": "2026-12-28",
     "state": "changed"
   },
   "https://oklahoma.gov/odot/business-center/traffic-approved-products-list.html": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "e4ed52c6dbe9440ab2610ef173711af13e96c7617258510f851652161f5d254d",
     "last_changed": "2026-12-21",
-    "state": "changed"
+    "state": "unchanged"
   },
   "https://path.fdot.gov/ProductTypes/Index/611": {
-    "checked": "2026-12-21",
-    "hash": "abe2eff006202a6ae67a966a0bc2c9341830a7221281bd90ef13d63479bfb788",
-    "last_changed": "2026-12-21",
+    "checked": "2026-12-28",
+    "hash": "a1a2751b2419e34664d9b9a02aa5313900884570ebfa87f01c1f14e3730a4356",
+    "last_changed": "2026-12-28",
     "state": "changed"
   },
   "https://portal.ct.gov/dot/-/media/dot/engineering/qpl/ctdot-qualified-product-list.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "d40e23afb39fa75c35e3eb69ad0632e4c19a82e2d252b3890d5ec2f7aae6f288",
     "last_changed": "2026-11-16",
     "state": "unchanged"
   },
   "https://transportation.ky.gov/Materials/Documents/LAM.pdf": {
-    "checked": "2026-12-21",
-    "hash": "51a37e26121fb63e4fe896b4e45784682e8e4a6666b434f497ef2d42d08382ce",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "41bbbe5edd18cc339a62757c1e25cdf7de402b24ae389641a7d456c4941c0caf",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://transportation.wv.gov/business/materials-testing-and-certification/division-approved-product-lists-apls": {
-    "checked": "2026-12-21",
-    "hash": "526e4b64f271d1fe90af28f5b9a18ce56d460ba27e478d07ed5e5db3032c4579",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "0d72e0beb3f27bae360b1edd42aca855f514dd147b3c5b2c824460c4d36d840a",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://vtrans.vermont.gov/highway/construct-material/test-cert/certification/approved-products-and-advanced-certifications": {
-    "checked": "2026-12-21",
-    "hash": "ec30638a2756266650663dec86c0ea3f980f27549592803cfe2e098078423837",
-    "last_changed": "2026-12-21",
+    "checked": "2026-12-28",
+    "hash": "f1925d8cbfa1cc06d482fcd44acb8a56287acee045ee674cd65f2a24868f43a5",
+    "last_changed": "2026-12-28",
     "state": "changed"
   },
   "https://webapp.dot.state.wy.us/ao/f?p=1600:1": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
+    "error": "Remote end closed connection without response",
     "hash": "107ca6aef886e4d253f9f327b27ad65ef1c368bedf5abce93cd80ab78f925b19",
     "last_changed": "2026-12-21",
-    "state": "new"
+    "state": "error"
   },
   "https://wisconsindot.gov/Documents/doing-bus/eng-consultants/cnslt-rsrces/tools/appr-prod/ap-current/electrical-qpl.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "87675488d3076a38ded363320bedfd6cc3b7d493a2e3263be792b801940fe008",
     "last_changed": "2026-12-21",
-    "state": "changed"
+    "state": "unchanged"
   },
   "https://wsdot.wa.gov/sites/default/files/2025-07/WSDOT-Traffic-Electrical-Approved-Products-List.xlsx": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "9b30ce2bbfba18dad59ce7e947b6b03667ff1f061a7650f36ff8577a20a8752e",
     "last_changed": "2026-11-16",
     "state": "unchanged"
   },
   "https://www.aldot.gov/publications/Materials/pdf/MSDSAR/QMSD/Liv06.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "a4a4572ed791c157e66219a4ac2061cec866fd3c534b6256532292270a28a609",
     "last_changed": "2026-11-16",
     "state": "unchanged"
   },
   "https://www.dot.ga.gov/PartnerSmart/Materials/Documents/qpl48.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "7be7d1c2cb27250d0eb93fa79fd75333fead9d2dc8ae81ef62cfdd3e8e88b9fd",
     "last_changed": "2026-12-21",
-    "state": "new"
+    "state": "unchanged"
   },
   "https://www.dot.nd.gov/approved-products": {
-    "checked": "2026-12-21",
-    "hash": "8c8e8fa54ec66b301b9a8a9cbba50afb8a352d6aa2ff911aad63fe5f6bf9165d",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "7fb72fa35f4c750c9bcae16781929c15c5f7b42131d4e3f273524a18ddbc150a",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://www.dot.nh.gov/about-nh-dot/divisions-bureaus-districts/materials-research/qualified-products-list-documents": {
-    "checked": "2026-12-21",
-    "error": "HTTP Error 403: Forbidden",
-    "hash": null,
-    "last_changed": null,
-    "state": "error"
-  },
-  "https://www.dot.nm.gov/highway-operations-program/operations-support-division-director/state-maintenance-bureau/approved-products-list/": {
-    "checked": "2026-12-21",
-    "hash": "bc9d597639c5592713b8d35b881332750bb5afd750b8772409145d643c7a4f09",
-    "last_changed": "2026-12-21",
+    "checked": "2026-12-28",
+    "hash": "ee8f2ca02ff9ae22e50971aee9673f1475c6f0b1d5048463b0c26b07bd62cf3a",
+    "last_changed": "2026-12-28",
     "state": "new"
   },
+  "https://www.dot.nm.gov/highway-operations-program/operations-support-division-director/state-maintenance-bureau/approved-products-list/": {
+    "checked": "2026-12-28",
+    "hash": "bc9d597639c5592713b8d35b881332750bb5afd750b8772409145d643c7a4f09",
+    "last_changed": "2026-12-21",
+    "state": "unchanged"
+  },
   "https://www.dot.nv.gov/doing-business/about-ndot/ndot-divisions/planning/research/qualified-products-list": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
     "last_changed": null,
     "state": "error"
   },
   "https://www.dot.ri.gov/documents/doingbusiness/materials/approved_materials.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "c279699c431d0610746542fd451d0a5b80bec018fed5cdec3c8c3d5cda30ff6a",
     "last_changed": "2026-12-21",
-    "state": "new"
+    "state": "unchanged"
   },
   "https://www.dot.state.mn.us/products/roadwaylighting/luminaires.html": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "41120ea9946478f93207edd9b03fe68a0b35f06f85995c4a005d704c8ea1c2d2",
     "last_changed": "2026-12-21",
-    "state": "changed"
+    "state": "unchanged"
   },
   "https://www.in.gov/indot/doing-business-with-indot/contractorsconstruction/division-of-materials-and-tests/qualified-products-lists_qualified-sources-lists": {
-    "checked": "2026-12-21",
-    "hash": "00bb6fb144f07c961748af63ac068879290d8e1b0e25a524b7ff4b50003b2ef9",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "39a81e8c9b11436ded7b94a696c7a9f2ee3299b56c28f45f442f2b8b53f287b5",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://www.maine.gov/dot/doing-business/bid-opportunities/qualified-products-list": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
     "last_changed": null,
     "state": "error"
   },
   "https://www.mass.gov/lists/qualified-construction-materials-list-qcml": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "error": "HTTP Error 403: Forbidden",
     "hash": "e0dd5686b83d7746673641684965b98f5e5fa4787e96475ee7d3753b941213fa",
     "last_changed": "2026-12-08",
     "state": "error"
   },
   "https://www.michigan.gov/mdot/business/construction/materials-source-guide": {
-    "checked": "2026-12-21",
-    "hash": "bb1d0ab2ec6de6f4a6bcf20ea1b32fc433a505653a5b85ef62b5771a3c5e3b90",
-    "last_changed": "2026-12-21",
-    "state": "new"
+    "checked": "2026-12-28",
+    "hash": "367b13f7dfe8b3ea940c92d1a1ab4c54ec728617fb636dbf59c98cf33dc2fcbd",
+    "last_changed": "2026-12-28",
+    "state": "changed"
   },
   "https://www.modot.org/media/39242": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "dd3e2a7d7644e36ba05be0b9703991d443c107329dacb33de8979b6e0e0d24ad",
     "last_changed": "2026-11-16",
     "state": "unchanged"
   },
   "https://www.nj.gov/transportation/eng/elec/EEDB.shtm": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "d13b30313746a8e3fbe02619e122ea5f7bbcd5f1a16d50a252dfc0dbc3bd9faf",
     "last_changed": "2026-11-16",
     "state": "unchanged"
   },
   "https://www.oregon.gov/odot/Construction/Documents/qpl.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "7a3a4b7a67d2ff3c88d6628761269e79a3ce678e8c31b8f526089b3a6c909714",
     "last_changed": "2026-12-21",
-    "state": "new"
+    "state": "unchanged"
   },
   "https://www.roads.maryland.gov/OMT/luminares.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "70fdac0a1850e074f15601f42bfa983f41c9095ba4874df20af4c77b9eb5af3d",
     "last_changed": "2026-12-21",
-    "state": "new"
+    "state": "unchanged"
   },
   "https://www.tn.gov/content/dam/tn/tdot/hq-materials-tests/qpl/Monthly_QPL.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "error": "HTTP Error 403: Forbidden",
     "hash": null,
     "last_changed": null,
     "state": "error"
   },
   "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/approved-materials-list": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "error": "HTTP Error 404: Not Found",
     "hash": null,
     "last_changed": null,
     "state": "error"
   },
   "https://www.txdot.gov/content/dam/docs/division/mtd/mpl/riaes.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "ebee5609917a63df313d006084f3b6f30fad8517a6063a367c63e94061d7b3e7",
     "last_changed": "2026-11-16",
     "state": "unchanged"
   },
   "https://www.vdot.virginia.gov/media/vdotvirginiagov/doing-business/technical-guidance-and-support/materials/materials-approved-list_acc.pdf": {
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "hash": "adad749fbbc21462ee88d35a0598e9842aae2b746cc31efa16757b4397546b33",
     "last_changed": "2026-12-21",
-    "state": "changed"
+    "state": "unchanged"
   }
 }
